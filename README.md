@@ -2,7 +2,7 @@
 
 Code to reproduce the simulations of Figures 2–5 of
 
-> Soldado-Magraner S., McDowell J., … Buonomano D.V. *A computational theory of short-term synaptic plasticity: synapses learn to tell time.*
+> Soldado-Magraner S., McDowell J., Zhou S., Buonomano D.V. *A computational theory of short-term synaptic plasticity: synapses learn to tell time.*
 
 Spiking networks are trained with surrogate gradients (backpropagation through
 time). Each synapse has Tsodyks–Markram short-term plasticity (STP) with
