@@ -85,3 +85,7 @@ downloaded to `~/data/hdspikes` on the first run.
     python shd_hidden.py --cond tausyn2 --hidden 50 --seed 20
     python plot_example.py                    # Fig. 5B-C: one digit forward and reversed
     python plot_shd.py                        # Fig. 5D-E: forward and reversed test accuracy
+
+## License
+
+MIT, see `LICENSE`.
